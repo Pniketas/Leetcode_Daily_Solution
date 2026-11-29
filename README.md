@@ -35,6 +35,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3131-find-the-integer-added-to-array-i](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3131-find-the-integer-added-to-array-i/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3668-restore-finishing-order/) | Easy |
 | [3895-count-digit-appearances](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3895-count-digit-appearances/) | Medium |
