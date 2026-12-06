@@ -73,6 +73,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0557-reverse-words-in-a-string-iii](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -156,6 +157,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0735-asteroid-collision](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0735-asteroid-collision/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
