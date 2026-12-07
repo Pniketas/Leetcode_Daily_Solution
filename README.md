@@ -22,6 +22,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0455-assign-cookies](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0455-assign-cookies/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0496-next-greater-element-i/) | Easy |
@@ -116,6 +117,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2769-find-the-maximum-achievable-number](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -156,6 +158,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0020-valid-parentheses/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0735-asteroid-collision/) | Medium |
