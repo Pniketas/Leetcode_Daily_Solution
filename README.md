@@ -72,6 +72,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0071-simplify-path](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0071-simplify-path/) | Medium |
+| [0394-decode-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0394-decode-string/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0856-score-of-parentheses/) | Medium |
@@ -162,6 +163,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0020-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0071-simplify-path](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0071-simplify-path/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0394-decode-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0394-decode-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0735-asteroid-collision/) | Medium |
@@ -202,4 +204,8 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0394-decode-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0394-decode-string/) | Medium |
 <!---LeetCode Topics End-->
