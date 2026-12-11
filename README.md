@@ -77,6 +77,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -170,6 +171,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0856-score-of-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0946-validate-stack-sequences/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -199,6 +201,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [0020-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0856-score-of-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
