@@ -82,6 +82,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
