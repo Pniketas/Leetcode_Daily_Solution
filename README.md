@@ -214,5 +214,10 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0394-decode-string/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
