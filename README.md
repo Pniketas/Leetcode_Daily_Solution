@@ -219,5 +219,6 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
