@@ -103,6 +103,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3794-reverse-string-prefix/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +138,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3895-count-digit-appearances/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -151,6 +153,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3174-clear-digits](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3174-clear-digits/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
