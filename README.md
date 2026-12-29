@@ -232,4 +232,8 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0206-reverse-linked-list/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 <!---LeetCode Topics End-->
