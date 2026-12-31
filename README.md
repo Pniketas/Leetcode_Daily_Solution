@@ -47,6 +47,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0496-next-greater-element-i](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0496-next-greater-element-i/) | Easy |
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -56,6 +57,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0076-minimum-window-substring](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 ## Two Pointers
@@ -77,6 +79,7 @@ The purpose of this repository is to maintain consistency in problem-solving, st
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0020-valid-parentheses/) | Easy |
 | [0071-simplify-path](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0071-simplify-path/) | Medium |
+| [0076-minimum-window-substring](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0394-decode-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0394-decode-string/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Pniketas/Leetcode_Daily_Solution/tree/main/0567-permutation-in-string/) | Medium |
